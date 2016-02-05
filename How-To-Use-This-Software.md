@@ -50,9 +50,9 @@ http://mad-phenom.googlecode.com/files/x7classic-etrigger-0.1.2.hex
 Then execute the following commands at your command prompt:
 
 Run this command and verify that the Device signature is 0x1e9207
-{{{
+```
 avrdude -pt44 -cusbasp
-}}}
+```
 
 If your device signature does not match the above.  Please post a comment to the wiki or to the YouTube videos.
 
@@ -64,23 +64,23 @@ avrdude -cusbasp -pt44 -U hfuse:w:0xDF:m
 avrdude -cusbasp -pt44 -U efuse:w:0xFF:m
 ```
 
-= Programming your new eTrigger =
+# Programming your new eTrigger
 
-==Phenom Programming Part 1==
+## Phenom Programming Part 1
 This video will show you how to install the code on your eTrigger.
 
 Video Link: http://www.youtube.com/watch?v=ukOMqf9Xon8
 
 <wiki:video url="http://www.youtube.com/watch?v=ukOMqf9Xon8"/>
 
-==Phenom Programming Part 2==
+## Phenom Programming Part 2
 This video is part 2 and will show you the software portion of installing the new programming on your eTrigger.
 
 Video Link: http://www.youtube.com/watch?v=U5SsedGsSBo
 
 <wiki:video url="http://www.youtube.com/watch?v=U5SsedGsSBo"/>
 
-==Using the new programming==
+## Using the new programming
 Here is a video describing how to program your new eTrigger once the code has been installed.
 
 Video Link: http://www.youtube.com/watch?v=ri1BCnOoSr8
@@ -119,8 +119,8 @@ Preset (Orange blink indicating the preset you are about to edit)
 ***
 
 
-=Experimental=
-===Programming with Diamex DX ISP in Windows ===
+# Experimental
+## Programming with Diamex DX ISP in Windows
 
 First you will need to find which com port the Diamex DX ISP is hooked up to.  This can be found in the Windows Device Manager.
 
