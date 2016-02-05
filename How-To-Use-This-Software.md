@@ -9,13 +9,14 @@ Hopefully your programmer will supply voltage to the chip.  If so, you need to v
 
 With that out of the way, you'll need to connect each pin to the Phenom's appropriate pin.  Examples:
 
-|| *Programmer* || *Phenom* ||
-|| Vcc || Vcc (Pin 1) ||
-|| GND || GND (Pin 14) ||
-|| RESET || RESET (Pin 4) ||
-|| MOSI || MOSI (Pin 7) ||
-|| MISO || MISO (Pin 8) ||
-|| SCK || SCK (Pin 9) ||
+| *Programmer* | *Phenom* |
+|---|---|
+| Vcc | Vcc (Pin 1) |
+| GND | GND (Pin 14) |
+| RESET | RESET (Pin 4) |
+| MOSI | MOSI (Pin 7) |
+| MISO | MISO (Pin 8) |
+| SCK | SCK (Pin 9) |
 
 To connect to the Phenom pins, I held one set of leads in my left hand and the other set in my right and pressed them carefully against the appropriate pins on the phenom chip, and used either another person or some other random appendage (nose, toe, etc) to press the enter key for the command.
 
@@ -23,7 +24,7 @@ To connect to the Phenom pins, I held one set of leads in my left hand and the o
 
 `*` *Please note that this chip was desoldered and placed on a breadboard for debugging purposes only.  You will not be required to solder or desolder anything to implement this code.*
 
-=== ISP Programmer I used ===
+### ISP Programmer I used
 http://www.amazon.com/SainSmart-Programmer-ATMEL-ATMega-ATTiny/dp/B0051SRZWC/ref=sr_1_1?ie=UTF8&qid=1338268631&sr=8-1
 
 *Driver for usbasp:*
@@ -34,16 +35,16 @@ http://www.fischl.de/usbasp/
 
 Though there are cheaper (just as compatible) versions available.  Just search eBay for ISP programmer and find one that is compatible with your operating system, supported by avrdude, and supplies 5v.  You should be able to find one for under $10 USD.
 
-=== Recommended Purchase ===
+### Recommended Purchase
 http://www.amazon.com/Breadboard-jumper-wire-70pcs-pack/dp/B0040DEI9M/ref=pd_sim_t_3
 
-= AVRDUDE command to write HEX to chip =
+#### AVRDUDE command to write HEX to chip
 First start by downloading the latest version of our programming:
 
-==Phenom==
+#### Phenom
 http://mad-phenom.googlecode.com/files/phenomx7-etrigger-1.0.1.hex
 
-==X7 Classic / A5==
+#### X7 Classic / A5
 http://mad-phenom.googlecode.com/files/x7classic-etrigger-0.1.2.hex
 
 Then execute the following commands at your command prompt:
@@ -56,12 +57,12 @@ avrdude -pt44 -cusbasp
 If your device signature does not match the above.  Please post a comment to the wiki or to the YouTube videos.
 
 Run these commands to write the software to your chip:
-{{{
+```
 avrdude -F -e -v -pt44 -cusbasp -D -Uflash:w:"C:\tmp\phenomx7-etrigger-1.0.1.hex":i
 avrdude -cusbasp -pt44 -U lfuse:w:0xE2:m
 avrdude -cusbasp -pt44 -U hfuse:w:0xDF:m
 avrdude -cusbasp -pt44 -U efuse:w:0xFF:m
-}}}
+```
 
 = Programming your new eTrigger =
 
@@ -86,8 +87,8 @@ Video Link: http://www.youtube.com/watch?v=ri1BCnOoSr8
 
 <wiki:video url="http://www.youtube.com/watch?v=ri1BCnOoSr8"/>
 
-==There have been some modifications to the menu (added presets and Ammo Limit):==
-{{{
+## There have been some modifications to the menu (added presets and Ammo Limit):
+```
 Preset (Orange blink indicating the preset you are about to edit)
     Firing Mode (alternating green and red)
         Full Auto (Flashing Red)
@@ -102,18 +103,21 @@ Preset (Orange blink indicating the preset you are about to edit)
         0 - 250
     Safety Shots (Solid Green)
         0 - 5
-}}}
+```
 
-== Pins from MCU to Phenom ==
-|| *Programmer* || *Phenom* ||
-|| Pin 3 || Push Button ||
-|| Pin 5 || Trigger sensor 1 ||
-|| Pin 6 || Solenoid ||
-|| Pin 7 || Trigger sensor 2 ||
-|| Pin 11 || Green LED ||
-|| Pin 12 || Red LED ||
+## Pins from MCU to Phenom
+| *Programmer* | *Phenom* |
+|---|---|
+| Pin 3 | Push Button |
+| Pin 5 | Trigger sensor 1 |
+| Pin 6 | Solenoid |
+| Pin 7 | Trigger sensor 2 |
+| Pin 11 | Green LED |
+| Pin 12 | Red LED |
 
-----
+
+***
+
 
 =Experimental=
 ===Programming with Diamex DX ISP in Windows ===
@@ -121,14 +125,14 @@ Preset (Orange blink indicating the preset you are about to edit)
 First you will need to find which com port the Diamex DX ISP is hooked up to.  This can be found in the Windows Device Manager.
 
 Test your programmer with the following command (replace COM3 with whichever COM port your programmer is hooked up to):
-{{{
+```
 avrdude -pt44 -cstk500v2 -P\\.\COM10 -b9600
-}}}
+```
 
 Program the chip:
-{{{
+```
 avrdude -F -e -v -pt44 -cstk500v2 -P\\.\COM10 -b9600 -D -Uflash:w:"C:\tmp\phenomx7-etrigger-1.0.1.hex":i
 avrdude -cstk500v2 -pt44 -P\\.\COM10 -b9600 -U lfuse:w:0xE2:m
 avrdude -cstk500v2 -pt44 -P\\.\COM10 -b9600 -U hfuse:w:0xDF:m
 avrdude -cstk500v2 -pt44 -P\\.\COM10 -b9600 -U efuse:w:0xFF:m
-}}}
+```
