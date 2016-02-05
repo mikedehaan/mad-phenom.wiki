@@ -1,6 +1,4 @@
-#summary This section will describe how to use this software with your Tippmann X7 Phenom
-
-= How to write to the chip =
+# How to write to the chip
 First things first, you're going to have to buy an ISP programmer.  A common/cheap programmer that will work for this is the USBasp, though you can use any programmer as long as it's compatible with avrdude (see http://www.ladyada.net/learn/avr/avrdude.html for a list of compatible programmers).
 
 Next, you will need to download and install avrdude.  I would suggest you download and install WinAVR from http://winavr.sourceforge.net/  This will include avrdude and will make things easier in the long run.
@@ -21,7 +19,7 @@ With that out of the way, you'll need to connect each pin to the Phenom's approp
 
 To connect to the Phenom pins, I held one set of leads in my left hand and the other set in my right and pressed them carefully against the appropriate pins on the phenom chip, and used either another person or some other random appendage (nose, toe, etc) to press the enter key for the command.
 
-http://phenomx7-etrigger.googlecode.com/svn/wiki/phenomPinOut.JPG
+[[images/phenomPinOut.JPG]]
 
 `*` *Please note that this chip was desoldered and placed on a breadboard for debugging purposes only.  You will not be required to solder or desolder anything to implement this code.*
 
@@ -32,7 +30,7 @@ http://www.amazon.com/SainSmart-Programmer-ATMEL-ATMega-ATTiny/dp/B0051SRZWC/ref
 http://www.fischl.de/usbasp/
 
 *Pin out for USBasp:*
-http://wiki.mad-phenom.googlecode.com/git/usbaspPinout.jpg
+[[images/usbaspPinout.jpg]]
 
 Though there are cheaper (just as compatible) versions available.  Just search eBay for ISP programmer and find one that is compatible with your operating system, supported by avrdude, and supplies 5v.  You should be able to find one for under $10 USD.
 
