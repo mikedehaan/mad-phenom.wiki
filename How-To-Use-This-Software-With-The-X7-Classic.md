@@ -1,4 +1,4 @@
-#summary This section will describe how to use this software with your Tippmann X7 Classic
+# This section will describe how to use this software with your Tippmann X7 Classic
 
 =Flashing the Tippmann X7 Classic=
 
@@ -15,17 +15,18 @@ Hopefully your programmer will supply voltage to the chip.  If so, you need to v
 
 With that out of the way, you'll need to connect each pin to the Phenom's appropriate pin.  Examples:
 
-|| *Programmer* || *Phenom* ||
-|| Vcc || Vcc (Pin 1) ||
-|| GND || GND (Pin 14) ||
-|| RESET || RESET (Pin 4) ||
-|| MOSI || MOSI (Pin 7) ||
-|| MISO || MISO (Pin 8) ||
-|| SCK || SCK (Pin 9) ||
+| *Programmer* | *Phenom* |
+|---|---|
+| Vcc | Vcc (Pin 1) |
+| GND | GND (Pin 14) |
+| RESET | RESET (Pin 4) |
+| MOSI | MOSI (Pin 7) |
+| MISO | MISO (Pin 8) |
+| SCK | SCK (Pin 9) |
 
 To connect to the Phenom pins, I held one set of leads in my left hand and the other set in my right and pressed them carefully against the appropriate pins on the phenom chip, and used either another person or some other random appendage (nose, toe, etc) to press the enter key for the command.
 
-http://phenomx7-etrigger.googlecode.com/svn/wiki/phenomPinOut.JPG
+[[images/phenomPinOut.JPG]]
 
 `*` *Please note that this chip was desoldered and placed on a breadboard for debugging purposes only.  You will not be required to solder or desolder anything to implement this code.*
 
