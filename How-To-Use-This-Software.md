@@ -136,3 +136,8 @@ avrdude -cstk500v2 -pt44 -P\\.\COM10 -b9600 -U lfuse:w:0xE2:m
 avrdude -cstk500v2 -pt44 -P\\.\COM10 -b9600 -U hfuse:w:0xDF:m
 avrdude -cstk500v2 -pt44 -P\\.\COM10 -b9600 -U efuse:w:0xFF:m
 ```
+
+# Spare Parts
+
+Power-on Hall Effect Sensor
+[A1120LUA](https://www.digikey.com/product-detail/en/allegro-microsystems-llc/A1120LUA-T/620-1330-ND/2075330)
