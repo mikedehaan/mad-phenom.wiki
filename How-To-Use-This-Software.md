@@ -142,6 +142,9 @@ avrdude -cstk500v2 -pt44 -P\\.\COM10 -b9600 -U efuse:w:0xFF:m
 Power-on Hall Effect Sensor
 [A1120LUA](https://www.digikey.com/product-detail/en/allegro-microsystems-llc/A1120LUA-T/620-1330-ND/2075330)
 
+Trigger Sensor (Just above power-on sensor)
+[A3213EUA](http://www.digikey.com/products/en?keywords=A3213EUA-T)
+
 # Disclaimer
 
 <sub>Copyright 2017 Mike De Haan</sub>
