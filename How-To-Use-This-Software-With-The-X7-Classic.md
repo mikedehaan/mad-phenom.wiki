@@ -104,6 +104,7 @@ Selector (1 Red blink for F, 2 Red blinks for FA)
 ## Pins from MCU to Phenom
 | *Programmer* | *Phenom* |
 |---|---|
+| Pin 2 | Selector Switch ("F" or "FA") |
 | Pin 3 | Push Button |
 | Pin 5 | Trigger sensor 1 |
 | Pin 6 | Solenoid |
