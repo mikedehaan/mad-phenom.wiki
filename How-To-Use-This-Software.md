@@ -42,10 +42,10 @@ http://www.amazon.com/Breadboard-jumper-wire-70pcs-pack/dp/B0040DEI9M/ref=pd_sim
 First start by downloading the latest version of our programming:
 
 #### Phenom
-[phenomx7-etrigger-1.0.3.hex](https://github.com/mikedehaan/mad-phenom/releases/download/1.0.3/phenomx7-etrigger-1.0.3.hex)
+[phenomx7-etrigger-1.0.4.hex](https://github.com/mikedehaan/mad-phenom/releases/download/1.0.4/phenomx7-etrigger-1.0.4.hex)
 
 #### X7 Classic / A5
-[x7classic-etrigger-1.0.3.hex](https://github.com/mikedehaan/mad-phenom/releases/download/1.0.3/x7classic-etrigger-1.0.3.hex)
+[x7classic-etrigger-1.0.4.hex](https://github.com/mikedehaan/mad-phenom/releases/download/1.0.4/x7classic-etrigger-1.0.4.hex)
 
 Then execute the following commands at your command prompt:
 
@@ -58,7 +58,7 @@ If your device signature does not match the above.  Please post a comment to the
 
 Run these commands to write the software to your chip:
 ```
-avrdude -F -e -v -pt44 -cusbasp -D -Uflash:w:"C:\tmp\phenomx7-etrigger-1.0.3.hex":i
+avrdude -F -e -v -pt44 -cusbasp -D -Uflash:w:"C:\tmp\phenomx7-etrigger-1.0.4.hex":i
 avrdude -cusbasp -pt44 -U lfuse:w:0xE2:m
 avrdude -cusbasp -pt44 -U hfuse:w:0xDF:m
 avrdude -cusbasp -pt44 -U efuse:w:0xFF:m
@@ -131,7 +131,7 @@ avrdude -pt44 -cstk500v2 -P\\.\COM10 -b9600
 
 Program the chip:
 ```
-avrdude -F -e -v -pt44 -cstk500v2 -P\\.\COM10 -b9600 -D -Uflash:w:"C:\tmp\phenomx7-etrigger-1.0.3.hex":i
+avrdude -F -e -v -pt44 -cstk500v2 -P\\.\COM10 -b9600 -D -Uflash:w:"C:\tmp\phenomx7-etrigger-1.0.4.hex":i
 avrdude -cstk500v2 -pt44 -P\\.\COM10 -b9600 -U lfuse:w:0xE2:m
 avrdude -cstk500v2 -pt44 -P\\.\COM10 -b9600 -U hfuse:w:0xDF:m
 avrdude -cstk500v2 -pt44 -P\\.\COM10 -b9600 -U efuse:w:0xFF:m
