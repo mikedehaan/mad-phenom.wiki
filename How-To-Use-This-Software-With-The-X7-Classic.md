@@ -35,7 +35,7 @@ http://www.amazon.com/SainSmart-Programmer-ATMEL-ATMega-ATTiny/dp/B0051SRZWC/ref
 http://www.fischl.de/usbasp/
 
 *Pin out for USBasp:*
-http://wiki.mad-phenom.googlecode.com/git/usbaspPinout.jpg
+[[images/usbaspPinout.jpg]]
 
 Though there are cheaper (just as compatible) versions available.  Just search eBay for ISP programmer and find one that is compatible with your operating system, supported by avrdude, and supplies 5v.  You should be able to find one for under $10 USD.
 
@@ -45,7 +45,7 @@ http://www.amazon.com/Breadboard-jumper-wire-70pcs-pack/dp/B0040DEI9M/ref=pd_sim
 #### AVRDUDE command to write HEX to chip
 First start by downloading the latest version of our programming:
 
-https://github.com/mikedehaan/mad-phenom/releases/download/1.0.1/x7classic-etrigger-1.0.1.hex
+https://github.com/mikedehaan/mad-phenom/releases/download/1.0.4/x7classic-etrigger-1.0.4.hex
 
 Then execute the following commands at your command prompt:
 
@@ -58,7 +58,7 @@ If your device signature does not match the above.  Please post a comment to the
 
 Run these commands to write the software to your chip:
 ```
-avrdude -F -e -v -pt44 -cusbasp -D -Uflash:w:"C:\tmp\x7classic-etrigger-1.0.1.hex":i
+avrdude -F -e -v -pt44 -cusbasp -D -Uflash:w:"C:\tmp\x7classic-etrigger-1.0.4.hex":i
 avrdude -cusbasp -pt44 -U lfuse:w:0xE2:m
 avrdude -cusbasp -pt44 -U hfuse:w:0xDF:m
 avrdude -cusbasp -pt44 -U efuse:w:0xFF:m
@@ -126,7 +126,7 @@ avrdude -pt44 -cstk500v2 -P\\.\COM10 -b9600
 
 Program the chip:
 ```
-avrdude -F -e -v -pt44 -cstk500v2 -P\\.\COM10 -b9600 -D -Uflash:w:"C:\tmp\x7classic-etrigger-1.0.1.hex":i
+avrdude -F -e -v -pt44 -cstk500v2 -P\\.\COM10 -b9600 -D -Uflash:w:"C:\tmp\x7classic-etrigger-1.0.4.hex":i
 avrdude -cstk500v2 -pt44 -P\\.\COM10 -b9600 -U lfuse:w:0xE2:m
 avrdude -cstk500v2 -pt44 -P\\.\COM10 -b9600 -U hfuse:w:0xDF:m
 avrdude -cstk500v2 -pt44 -P\\.\COM10 -b9600 -U efuse:w:0xFF:m
