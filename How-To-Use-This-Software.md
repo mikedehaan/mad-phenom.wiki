@@ -42,10 +42,10 @@ http://www.amazon.com/Breadboard-jumper-wire-70pcs-pack/dp/B0040DEI9M/ref=pd_sim
 First start by downloading the latest version of our programming:
 
 #### Phenom
-[phenomx7-etrigger-1.0.5.hex](https://github.com/mikedehaan/mad-phenom/releases/download/1.0.5/phenomx7-etrigger-1.0.5.hex)
+[phenomx7-etrigger-1.0.5.hex](https://github.com/mikedehaan/mad-phenom/releases/download/v1.0.5/phenomx7-etrigger-1.0.5.hex)
 
 #### X7 Classic / A5
-[x7classic-etrigger-1.0.5.hex](https://github.com/mikedehaan/mad-phenom/releases/download/1.0.5/x7classic-etrigger-1.0.5.hex)
+[x7classic-etrigger-1.0.5.hex](https://github.com/mikedehaan/mad-phenom/releases/download/v1.0.5/x7classic-etrigger-1.0.5.hex)
 
 Then execute the following commands at your command prompt:
 
